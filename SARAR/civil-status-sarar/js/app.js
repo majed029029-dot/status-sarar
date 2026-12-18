@@ -40,11 +40,11 @@
   // أرقام اختبار مصطنعة فقط:
   // 100001: المعاملة في مرحلة مراجعة البيانات.
   // 100002: البطاقة جاهزة للاستلام (حالة عرض فقط).
-  // 100003: رقم صحيح افتراضياً تابع لمركز آخر (حالة عرض فقط).
+  // 100003: رقم صحيح افتراضياً تابع لفرع آخر (حالة عرض فقط).
   const testRecords = {
     "100001": { center: "سرار", current: 2, state: "قيد مراجعة البيانات" },
     "100002": { center: "سرار", current: 5, state: "جاهزة للاستلام" },
-    "100003": { center: "مركز آخر", current: 0, state: "تابعة لمركز آخر" }
+    "100003": { center: "لفرع آخر", current: 0, state: "تابعة لفرع آخر" }
   };
   const stages = [
     "استلام الطلب",
@@ -86,7 +86,7 @@
       const status = done ? 'مكتملة' : (current ? 'قيد الإجراء' : 'لم تبدأ بعد');
       return `<div class="timeline-step ${cls}"><span class="step-circle">${symbol}</span><strong>${name}</strong><small>${status}</small></div>`;
     }).join('');
-    const ready = record.current === 5 ? `<div class="ready-box"><span class="ready-check">✓</span><div><strong>البطاقة الشخصية الإلكترونية الذكية جاهزة للاستلام.</strong><p>يرجى التوجه إلى فرع سرار للأحوال المدنية لاستلام بطاقتك الشخصية.</p></div></div>` : '';
+    const ready = record.current === 5 ? `<div class="ready-box"><span class="ready-check">✓</span><div><strong>البطاقة الشخصية الإلكترونية الذكية جاهزة للاستلام.</strong><p>يرجى التوجه إلى فرع سرار  لاستلام بطاقتك الشخصية.</p></div></div>` : '';
     result.innerHTML = `<article class="result-card"><div class="result-top"><div><h3>نتيجة الاستعلام</h3><p>عرض حالة تجريبية محلية للمعاملة</p></div><span class="status-pill">${record.state}</span></div><div class="result-number">رقم المتابعة: <strong>${number}</strong></div><div class="timeline">${steps}</div>${ready}</article>`;
   }
 
@@ -114,7 +114,7 @@
       if (!record) {
         showMessage('رقم المتابعة غير صحيح', 'رقم المتابعة غير صحيح، يرجى التأكد من الرقم وإعادة المحاولة.', true);
       } else if (record.center !== 'سرار') {
-        showMessage('المعاملة تابعة لمركز آخر', 'هذه المعاملة تابعة لمركز أحوال مدنية آخر، يرجى مراجعة المركز الذي تم تقديم الطلب لديه.');
+        showMessage('المعاملة تابعة لمركز آخر', 'هذه المعاملة تابعة لفرع أحوال مدنية آخر، يرجى مراجعة الفرع الذي تم تقديم الطلب لديه.');
       } else {
         showTimeline(number, record);
       }

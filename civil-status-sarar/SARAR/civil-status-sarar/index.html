@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b49">
+  <meta name="description" content="بوابة الاستعلام عن حالة طلب البطاقة الشخصية الإلكترونية الذكية - فرع سرار">
+  <title>فرع سرار | الاستعلام عن البطاقة الشخصية الإلكترونية الذكية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+        <div class="brand-mark" aria-hidden="true"><img src="assets/logo/civil-status-official.png" alt="شعار مصلحة الأحوال المدنية والسجل المدني" style="width:90%;height:90%;object-fit:contain"><i></i></div>
+        <div class="brand-copy">
+          <strong>مصلحة الأحوال المدنية والسجل المدني</strong>
+          <span>فرع الأحوال المدنية والسجل المدني</span>
+          <small>مــديـريـة ســـرار - مـحـافـظــة أبـيـن</small>
+        </div>
+      </a>
+      <div class="header-datetime" aria-label="التاريخ والوقت">
+        <div class="header-date"><span aria-hidden="true">▦</span><span id="currentDate">--</span></div>
+        <div class="header-time"><span aria-hidden="true">◷</span><time id="currentTime">--:--</time></div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="active">الرئيسية</a>
+        <a href="#inquiry">الاستعلام عن البطاقة</a>
+        <a href="#steps">مراحل الإصدار</a>
+        <a href="#contact">معلومات التواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-pattern"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span></span> الخدمات الإلكترونية · فرع الأحوال المدنية والسجل المدنـــــي .</div>
+        <h1>الاستعلام عن البطاقة<br><em>الشخصية الإلكترونية الذكية</em></h1>
+        <p>يمكنكم الاستعلام عن حالة طلب البطاقة الشخصية الإلكترونية الذكية ومتابعة مراحل إنجازها من خلال رقم السند أو رقم المتابعة.</p>
+        <a class="hero-link" href="#inquiry">انتقل إلى خدمة الاستعلام <b>←</b></a>
+      </div>
+      <div class="hero-seal" aria-label="شعار فرع سرار الأحوال المدنية والسجل المدني – فرع سرار">
+        <span class="seal-ring ring-outer"></span>
+        <span class="seal-ring ring-middle"></span>
+        <span class="seal-ring ring-inner"></span>
+        <div class="seal-orbit seal-orbit-outer" aria-hidden="true">
+          <span class="seal-light light-top"></span>
+          <span class="seal-light light-bottom"></span>
+          <span class="seal-light light-right"></span>
+          <span class="seal-light light-left"></span>
+        </div>
+        <div class="seal-orbit seal-orbit-inner" aria-hidden="true">
+          <span class="seal-inner-light inner-light-top"></span>
+          <span class="seal-inner-light inner-light-bottom"></span>
+          <span class="seal-inner-light inner-light-right"></span>
+          <span class="seal-inner-light inner-light-left"></span>
+        </div>
+        <div class="seal-inner"><strong>فـرع سـرار</strong><span>الأحوال المدنية</span><small>والسجل المدنــي</small></div>
+      </div>
+      <div class="hero-wave"></div>
+    </section>
+
+    <section class="intro-service-wrap" aria-labelledby="serviceIntroTitle">
+      <div class="container">
+        <div class="intro-service-card">
+          <div class="intro-service-icon" aria-hidden="true">✓</div>
+          <div class="intro-service-copy">
+            <span class="intro-service-kicker">نبذة عن الخدمة</span>
+            <h2 id="serviceIntroTitle">خدمة إلكترونية لمتابعة معاملتك بسهولة</h2>
+            <p>تهدف هذه البوابة إلى تسهيل متابعة طلبات البطاقة الشخصية الإلكترونية الذكية لدى فرع سرار، وتمكين المواطنين من الاطلاع على حالة معاملاتهم باستخدام رقم السند أو رقم المتابعة، دون الحاجة إلى مراجعة الفرع لمجرد الاستفسار عن الحالة.</p>
+            <div class="intro-service-note"><strong>قبل البدء:</strong> جهّز سند المعاملة، وأدخل رقم المتابعة كما هو مكتوب فيه. وتأكد من قراءة التنويه الخاص بطبيعة نتائج الاستعلام المعروضة.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="requirementsEntryTitle">
+      <div class="container narrow">
+        <div class="section-heading">
+          <div class="section-kicker">دليل الخدمات والوثائق</div>
+          <h2 id="requirementsEntryTitle">متطلبات استخراج البطاقة الذكية</h2>
+          <p>اطّلع على الوثائق المطلوبة بحسب حالتك قبل مراجعة فرع سرار.</p>
+        </div>
+        <div class="search-card">
+          <div class="search-card-head">
+            <div class="search-icon" aria-hidden="true">▤</div>
+            <div>
+              <h3>دليل متطلبات استخراج البطاقة</h3>
+              <p>تعرف على المستندات المطلوبة لكل حالة من حالات استخراج البطاقة الشخصية الذكية.</p>
+            </div>
+          </div>
+          <a class="submit-btn" href="requirements-page/requirements.html" style="text-decoration:none">
+            <span class="btn-label">عرض المتطلبات والوثائق</span>
+            <span class="btn-arrow">←</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section inquiry-section" id="inquiry">
+      <div class="container narrow">
+        <div class="section-heading">
+          <div class="section-kicker">خــدمـات الـفــرع</div>
+          <h2>استعلام عن حالة الطلب</h2>
+          <p>أدخل رقم السند أو رقم المتابعة لمعرفة حالة المعاملة.</p>
+        </div>
+        <div class="search-card">
+          <div class="search-card-head">
+            <div class="search-icon">⌕</div>
+            <div><h3>بيانات الاستعلام</h3><p>يرجى إدخال الرقم كما هو موضح في إيصال المعاملة.</p></div>
+          </div>
+          <form id="lookupForm" novalidate>
+            <label for="trackingNumber">رقم السند أو رقم المتابعة</label>
+            <div class="input-wrap">
+              <span aria-hidden="true">▤</span>
+              <input id="trackingNumber" name="trackingNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="أدخل رقم المتابعة" maxlength="24">
+              <button type="button" class="clear-btn" id="clearBtn" aria-label="مسح الرقم">×</button>
+            </div>
+            <p class="field-hint">أدخل الأرقام فقط، دون مسافات أو رموز.</p>
+            <p class="form-error" id="formError" role="alert"></p>
+            <button class="submit-btn" id="submitBtn" type="submit"><span class="btn-label">استعلام عن المعاملة</span><span class="btn-arrow">←</span></button>
+          </form>
+          <div class="privacy-note"><span>♧</span> تُستخدم بيانات الرقم المدخل لغرض الاستعلام في هذه الواجهة فقط.</div>
+        </div>
+        <div class="result-area" id="resultArea" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section stages-section" id="steps">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">رحلة إصدار البطاقة</div>
+          <h2>مراحل إنجاز المعاملة</h2>
+          <p>تمر معاملة إصدار البطاقة بخمس مراحل متتابعة.</p>
+        </div>
+        <div class="stages-preview">
+          <div class="stage-preview-item"><span class="preview-dot">1</span><strong>استلام الطلب</strong><small>تسجيل الطلب</small></div>
+          <div class="stage-preview-item"><span class="preview-dot">2</span><strong>مراجعة البيانات</strong><small>تدقيق المعلومات</small></div>
+          <div class="stage-preview-item"><span class="preview-dot">3</span><strong>طباعة البطاقة</strong><small>إعداد البطاقة</small></div>
+          <div class="stage-preview-item"><span class="preview-dot">4</span><strong>المراجعة والاعتماد</strong><small>التحقق النهائي</small></div>
+          <div class="stage-preview-item"><span class="preview-dot">5</span><strong>جاهزة للاستلام</strong><small>استلام البطاقة</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="container narrow">
+        <div class="section-heading">
+          <div class="section-kicker">إرشادات البطاقة الشخصية</div>
+          <h2>الاستفسارات الشائعة</h2>
+          <p>إجابات تساعدك على استخدام خدمة الاستعلام ومتابعة طلب البطاقة.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>كيف أعرف أن البطاقة أصبحت جاهزة للاستلام؟</summary>
+            <div class="faq-answer"><p>تابع حالة الطلب باستخدام رقم المتابعة. وعندما تظهر الحالة «جاهزة للاستلام»، تواصل مع الفرع للتأكد من إجراءات ومواعيد الاستلام قبل التوجه إليه.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>ما الفرق بين البطاقة الإلكترونية والبطاقة الذكية؟</summary>
+            <div class="faq-answer">
+              <p>لا يوجد فرق؛ فالبطاقة الإلكترونية الذكية هي نفسها البطاقة الذكية، والاسمان يُستخدمان للدلالة على البطاقة الشخصية الإلكترونية الصادرة عن الأحوال المدنية والسجل المدني، ويمكن استعلام حالتها بالطريقة نفسها برقم المتابعة.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>أين أجد رقم المتابعة أو رقم السند؟</summary>
+            <div class="faq-answer"><p>تجد رقم المتابعة في سند المعاملة الذي استلمته عند تقديم الطلب. استخدم الرقم المدوّن في السند، وليس رقم البطاقة الشخصية.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>كيف أدخل رقم المتابعة بشكل صحيح؟</summary>
+            <div class="faq-answer"><p>اكتب الأرقام الموجودة في سند المعاملة فقط، دون إضافة مسافات أو فواصل أو رموز، ثم اضغط على زر «استعلام عن المعاملة».</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>ماذا أفعل إذا ظهرت رسالة أن رقم المتابعة غير صحيح؟</summary>
+            <div class="faq-answer"><p>راجع الرقم في سند المعاملة وتأكد من إدخاله كاملاً وبالترتيب الصحيح، ثم أعد المحاولة. إذا استمرت المشكلة، تواصل مع الفرع عبر قنوات التواصل المعتمدة.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>هل يمكنني الاستعلام عن معاملة مقدمة في فرع آخر؟</summary>
+            <div class="faq-answer"><p>هذه البوابة مخصصة لخدمة فرع سرار. إذا كانت معاملتك مقدمة لدى فرع آخر، فيُرجى متابعة الاستعلام من خلال الفرع الذي استقبل الطلب.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>ماذا أفعل إذا فقدت سند المعاملة؟</summary>
+            <div class="faq-answer"><p>يرجى مراجعة فرع الأحوال المدنية الذي قدمت لديه الطلب، واتباع إجراءات التحقق المعتمدة لديه. لا ترسل بياناتك الشخصية في التعليقات أو عبر قنوات غير معتمدة.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>كم تستغرق معاملة إصدار البطاقة؟</summary>
+            <div class="faq-answer"><p>قد تختلف مدة الإنجاز بحسب إجراءات المعاملة والضغط على العمل. استخدم رقم المتابعة للاطلاع على الحالة، أو تواصل مع الفرع لمعرفة أي تحديثات معتمدة.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="brand-mark footer-mark"><img src="assets/logo/civil-status-emblem.svg" alt="" style="width:78%;height:78%;object-fit:contain"><i></i></div>
+        <div><strong>فرع الأحوال المدنية والسجل المدني</strong><span>مــديـريـة ســـرار - مـحـافـظــة أبـيـن</span></div>
+      </div>
+      <div class="footer-service"><strong>خدمة الاستعلام</strong><span>الاستعلام عن البطاقة الشخصية الإلكترونية الذكية</span></div>
+      <div class="footer-contact">
+        <strong>المساعدة والتواصل</strong>
+        <div class="contact-placeholder"><b>مدير الفرع</b><span class="empty-contact" aria-label="يُضاف الاسم ورقم التواصل لاحقاً"></span></div>
+        <div class="contact-placeholder"><b>الدعم الفني</b><span class="empty-contact" aria-label="يُضاف الاسم ورقم التواصل لاحقاً"></span></div>
+        <a class="whatsapp-contact" href="#" id="whatsappContact" aria-label="للاستفسار التواصل واتساب"><span aria-hidden="true">◉</span> للاستفسار : التواصل واتساب</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="container"><span>فرع الأحوال المدنية والسجل المدني </span><span>  ©  جميع الحقوق محفوظة    2027 </span></div></div>
+    <div class="developer-credit">
+      <div class="container">
+        <strong>التطوير والتنفيذ التقني</strong>
+        <span>تم تطوير وتصميم هذه الواجهة بواسطة: ماجد الكلدي</span>
+        <span>للتواصل التقني بشأن الموقع: <bdi dir="ltr">771709858</bdi></span>
+        <small>هذه بيانات التواصل تخص مطوّر الواجهة فقط، ولا تمثل قناة اتصال رسمية لمصلحة الأحوال المدنية.</small>
+      </div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
